@@ -63,3 +63,30 @@ sudo systemctl enable --now httpd
 ## Result
 Zabbix server successfully deployed and monitoring host metrics via Zabbix Agent.
 (Развернут сервер мониторинга Zabbix, выполняется сбор метрик с хоста через Zabbix Agent и отображение данных в веб-интерфейсе.)
+
+
+## Service Status (Logs)
+### PostgreSQL
+
+<img width="957" height="545" alt="image" src="https://github.com/user-attachments/assets/8fcc7efa-3de4-428e-90a0-8e257ffd38eb" />
+
+systemctl status postgresql --no-pager
+Active: active (running)
+Main PID: 657 (postgres)
+
+### Zabbix Server
+
+<img width="955" height="600" alt="image" src="https://github.com/user-attachments/assets/f8676209-d97f-40a8-ad34-75b2ac105433" />
+
+systemctl status zabbix-server-pgsql --no-pager
+Active: active (running)
+
+### httpd 
+
+<img width="857" height="417" alt="image" src="https://github.com/user-attachments/assets/633ebf50-c62d-42ec-bcf3-dd14abd1dea7" />
+systemctl status httpd --on-pager
+Active: active (running)
+
+### Zabbix
+
+<img width="1148" height="633" alt="image" src="https://github.com/user-attachments/assets/c592a09c-64cb-458e-af67-ea9650da8871" />
