@@ -1,11 +1,11 @@
 # Zabbix Monitoring System Deployment
-
-## Overview
+## Overview (Описание проекта)
 This project demonstrates the deployment and configuration of the Zabbix monitoring system on Arch Linux.
-
 The system was installed using PostgreSQL as a backend database and Apache with PHP for the web interface.
-
-## Technologies Used
+(В данном проекте выполнено развертывание и настройка системы мониторинга Zabbix на операционной системе Arch Linux.
+В качестве системы управления базами данных используется PostgreSQL.  
+Для веб-интерфейса настроен стек Apache + PHP)
+## Technologies Used (Используемые технологии)
 - Arch Linux  
 - Zabbix Server  
 - Zabbix Agent  
@@ -13,11 +13,11 @@ The system was installed using PostgreSQL as a backend database and Apache with 
 - Apache  
 - PHP  
 
-## Architecture
+## Architecture(Архитектура)
 Zabbix Agent → Zabbix Server → PostgreSQL  
 User → Apache → Zabbix Web Interface  
 
-## Installation Steps
+## Installation Steps (утсановка DB) 
 
 ### 1. Install PostgreSQL
 sudo pacman -S postgresql
@@ -42,7 +42,6 @@ zcat /usr/share/zabbix-server/database/postgresql/schema.sql.gz | psql -U zabbix
 
 ### 6. Configure Zabbix Server
 Edit:
-
 /etc/zabbix/zabbix_server.conf  
 
 DBHost=localhost  
@@ -52,7 +51,6 @@ DBPassword=StrongPassHere
 
 ### 7. Configure PHP
 Edit:
-
 /etc/php/php.ini  
 
 date.timezone = Asia/Almaty  
@@ -64,3 +62,4 @@ sudo systemctl enable --now httpd
 
 ## Result
 Zabbix server successfully deployed and monitoring host metrics via Zabbix Agent.
+(Развернут сервер мониторинга Zabbix, выполняется сбор метрик с хоста через Zabbix Agent и отображение данных в веб-интерфейсе.)
